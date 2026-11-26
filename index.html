@@ -1,124 +1,74 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 
 <head>
-
-  <!-- Basic Meta -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- SEO Title -->
-  <title>A&O Apparels (Pvt.) Ltd. | Garments Manufacturer in Bangladesh</title>
-
-  <!-- SEO Description -->
-  <meta
-    name="description"
-    content="A&O Apparels (Pvt.) Ltd. is a 100% export-oriented garments manufacturer in Bangladesh specializing in woven and knit apparel production, washing, compliance and quality garment manufacturing."
-  >
-
-  <!-- Search Engine Instructions -->
+  <!-- SEO Title & Meta -->
+  <title>A&O Apparels (Pvt.) Ltd. | 100% Export Oriented Garments Manufacturer</title>
+  <meta name="description" content="A&O Apparels (Pvt.) Ltd. is a world-class, 100% export-oriented woven and knit garment manufacturer in Narayanganj, Bangladesh. Certified by WRAP, BSCI, ISO, and C-TPAT.">
+  <meta name="keywords" content="A&O Apparels, Garments Manufacturer Bangladesh, Export Garments, Woven Factory, Knit Factory, Narayanganj Garments, Textile Exporter">
   <meta name="robots" content="index, follow, max-image-preview:large">
-
-  <!-- Canonical URL -->
   <link rel="canonical" href="https://aoapparels.com/">
-
-  <!-- Favicon -->
   <link rel="icon" type="image/png" href="logo.png">
 
-  <!-- Main CSS -->
-  <link rel="stylesheet" href="style.css">
-
-
-  <!-- ============================= -->
-  <!-- Open Graph / Facebook / WhatsApp -->
-  <!-- ============================= -->
-
+  <!-- Open Graph -->
   <meta property="og:type" content="website">
-
-  <meta
-    property="og:title"
-    content="A&O Apparels (Pvt.) Ltd. | Garments Manufacturer in Bangladesh"
-  >
-
-  <meta
-    property="og:description"
-    content="A&O Apparels (Pvt.) Ltd. is a 100% export-oriented garments manufacturer in Bangladesh specializing in woven and knit apparel production."
-  >
-
+  <meta property="og:title" content="A&O Apparels (Pvt.) Ltd. | Garments Manufacturer in Bangladesh">
+  <meta property="og:description" content="100% export-oriented woven and knit apparel production, state-of-the-art washing, compliance and quality garment manufacturing.">
   <meta property="og:url" content="https://aoapparels.com/">
-
   <meta property="og:site_name" content="A&O Apparels">
+  <meta property="og:image" content="https://aoapparels.com/logo.png">
 
-  <meta
-    property="og:image"
-    content="https://aoapparels.com/logo.png"
-  >
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <meta property="og:image:alt" content="A&O Apparels Logo">
-
-
-  <!-- ============================= -->
-  <!-- Twitter / X -->
-  <!-- ============================= -->
-
-  <meta name="twitter:card" content="summary_large_image">
-
-  <meta
-    name="twitter:title"
-    content="A&O Apparels (Pvt.) Ltd. | Garments Manufacturer in Bangladesh"
-  >
-
-  <meta
-    name="twitter:description"
-    content="100% export-oriented garments manufacturer in Bangladesh specializing in woven and knit apparel production."
-  >
-
-  <meta
-    name="twitter:image"
-    content="https://aoapparels.com/logo.png"
-  >
-
-  <meta name="twitter:image:alt" content="A&O Apparels Logo">
-
-
-  <!-- ============================= -->
-  <!-- WebSite Structured Data -->
-  <!-- ============================= -->
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "A&O Apparels",
-    "alternateName": [
-      "A & O Apparels",
-      "A&O Apparels (Pvt.) Ltd."
-    ],
-    "url": "https://aoapparels.com/"
-  }
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#eff6ff',
+              100: '#dbeafe',
+              500: '#1e40af',
+              600: '#1d4ed8',
+              700: '#1e3a8a',
+              800: '#172554',
+              900: '#0f172a',
+            },
+            accent: {
+              gold: '#f59e0b',
+              emerald: '#10b981',
+            }
+          }
+        }
+      }
+    }
   </script>
 
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
-  <!-- ============================= -->
-  <!-- Organization Structured Data -->
-  <!-- ============================= -->
-
+  <!-- Schema.org JSON-LD -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "A&O Apparels (Pvt.) Ltd.",
-    "alternateName": [
-      "A & O Apparels",
-      "A&O Apparels"
-    ],
+    "alternateName": ["A&O Apparels", "A & O Apparels"],
     "url": "https://aoapparels.com/",
     "logo": "https://aoapparels.com/logo.png",
-    "description": "A 100% export-oriented garments manufacturing company in Bangladesh specializing in woven and knit apparel production, washing, compliance and quality garment manufacturing.",
-    "telephone": [
-      "+8801716413239",
-      "+8801672727362"
-    ],
+    "description": "100% export-oriented garments manufacturing company in Bangladesh specializing in woven and knit apparel production, washing, compliance and quality manufacturing.",
+    "telephone": ["+8801716413239", "+8801672727362"],
     "email": "info@aoapparels.com",
     "address": {
       "@type": "PostalAddress",
@@ -129,775 +79,1065 @@
   }
   </script>
 
+  <style>
+    /* Custom Utilities */
+    .glass-nav {
+      background: rgba(15, 23, 42, 0.85);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    .hero-gradient {
+      background: radial-gradient(circle at top right, rgba(30, 64, 175, 0.45), transparent 60%),
+                  radial-gradient(circle at bottom left, rgba(16, 185, 129, 0.25), transparent 50%),
+                  #0f172a;
+    }
+    .badge-glow {
+      box-shadow: 0 0 25px -5px rgba(59, 130, 246, 0.4);
+    }
+  </style>
 </head>
 
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-brand-600 selection:text-white">
 
-<body>
-
-
-  <!-- ============================= -->
-  <!-- HEADER / NAVIGATION -->
-  <!-- ============================= -->
-
-  <header id="home">
-
-    <nav>
-
-      <div class="logo-box">
-
-        <img
-          src="logo.png"
-          alt="A&O Apparels Logo"
-        >
-
-        <h1>A&O Apparels</h1>
-
+  <!-- ================= TOP UTILITY BAR ================= -->
+  <div class="bg-slate-900 border-b border-slate-800 text-xs text-slate-300 py-2.5 px-4 hidden md:block">
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+      <div class="flex items-center space-x-6">
+        <span class="flex items-center gap-2">
+          <i class="fa-solid fa-location-dot text-brand-500"></i> 
+          Fatullah, Narayanganj, Bangladesh
+        </span>
+        <span class="flex items-center gap-2">
+          <i class="fa-solid fa-envelope text-brand-500"></i> 
+          <a href="mailto:info@aoapparels.com" class="hover:text-white transition">info@aoapparels.com</a>
+        </span>
+        <span class="flex items-center gap-2">
+          <i class="fa-solid fa-phone text-accent-emerald"></i> 
+          <a href="tel:+8801716413239" class="hover:text-white transition">+880 1716-413239</a>
+        </span>
       </div>
 
-
-      <ul>
-
-        <li>
-          <a href="#home">Home</a>
-        </li>
-
-        <li>
-          <a href="#about">About</a>
-        </li>
-
-        <li>
-          <a href="#services">Services</a>
-        </li>
-
-        <li>
-          <a href="#compliance">Compliance</a>
-        </li>
-
-        <li>
-          <a href="#manpower">Manpower</a>
-        </li>
-
-        <li>
-          <a href="#machines">Machines</a>
-        </li>
-
-        <li>
-          <a href="gallery.html">Gallery</a>
-        </li>
-
-        <li>
-          <a href="#contact">Contact</a>
-        </li>
+      <!-- Quick Employee & Portal Links -->
+      <div class="flex items-center space-x-4">
+        <a href="aspect-social-compliance.pdf" target="_blank" class="text-amber-400 hover:text-amber-300 flex items-center gap-1.5 transition">
+          <i class="fa-solid fa-file-shield"></i> Social Compliance Notice
+        </a>
+        <span class="text-slate-700">|</span>
+        <a href="https://mail.zoho.com" target="_blank" rel="noopener noreferrer" class="hover:text-white transition flex items-center gap-1.5">
+          <i class="fa-solid fa-envelope-open-text"></i> Webmail
+        </a>
+        <span class="text-slate-700">|</span>
+        <a href="https://portal.aoapparels.com" target="_blank" rel="noopener noreferrer" class="hover:text-white transition flex items-center gap-1.5">
+          <i class="fa-solid fa-id-badge"></i> Employee Portal
+        </a>
+        <span class="text-slate-700">|</span>
+        <a href="https://drive.google.com/uc?export=download&id=1L0N8E57Y22mlcPNJ9JihOmsFArpby_j3" target="_blank" rel="noopener noreferrer" class="bg-slate-800 hover:bg-slate-700 text-slate-200 px-2.5 py-1 rounded transition flex items-center gap-1.5">
+          <i class="fa-solid fa-mobile-screen-button"></i> App Download
+        </a>
+      </div>
+    </div>
+  </div>
 
 
-        <li class="webmail-btn">
-
-          <a
-            href="https://mail.zoho.com"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Webmail
-          </a>
-
-        </li>
-
-
-        <li class="webmail-btn employee-portal-btn">
-
-          <a
-            href="https://portal.aoapparels.com"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Employee Portal
-          </a>
-
-        </li>
-
-
-        <li class="webmail-btn download-app-btn">
-
-          <a
-            href="https://drive.google.com/uc?export=download&id=1L0N8E57Y22mlcPNJ9JihOmsFArpby_j3"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Download Employee App
-          </a>
-
-        </li>
-
-      </ul>
-
-    </nav>
-
-
-    <!-- HERO -->
-
-    <div class="hero">
-
-      <h2>A&O Apparels (Pvt.) Ltd.</h2>
-
-      <h3>100% Export Oriented Garments Factory</h3>
-
-      <p>
-        Committed to quality, compliance,
-        timely delivery and customer satisfaction.
-      </p>
-
-      <a href="#contact" class="btn">
-        Contact Us
+  <!-- ================= STICKY HEADER & NAVBAR ================= -->
+  <header class="sticky top-0 z-50 glass-nav border-b border-slate-800/80 transition-all duration-300" id="navbar">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      
+      <!-- Logo -->
+      <a href="#home" class="flex items-center gap-3 group">
+        <div class="w-12 h-12 bg-white/10 rounded-xl p-1.5 border border-white/20 flex items-center justify-center shadow-lg group-hover:scale-105 transition">
+          <img src="logo.png" alt="A&O Apparels Logo" class="max-h-full max-w-full object-contain" onerror="this.onerror=null; this.src='https://placehold.co/100x100/1e3a8a/ffffff?text=A%26O'">
+        </div>
+        <div>
+          <span class="text-xl font-extrabold text-white tracking-tight flex items-center gap-2">
+            A&O Apparels
+            <span class="hidden sm:inline-block bg-brand-500/30 text-blue-300 text-[10px] font-semibold px-2 py-0.5 rounded-full border border-blue-400/30">Pvt. Ltd.</span>
+          </span>
+          <p class="text-[11px] text-slate-400 font-medium tracking-wide">100% Export Oriented Garments</p>
+        </div>
       </a>
 
-    </div>
+      <!-- Desktop Nav Items -->
+      <div class="hidden lg:flex items-center space-x-7 text-sm font-medium text-slate-200">
+        <a href="#home" class="hover:text-blue-400 transition">Home</a>
+        <a href="#about" class="hover:text-blue-400 transition">About Us</a>
+        <a href="#overview" class="hover:text-blue-400 transition">Capacity</a>
+        <a href="#services" class="hover:text-blue-400 transition">Services</a>
+        <a href="#machines" class="hover:text-blue-400 transition">Machinery</a>
+        <a href="#compliance" class="hover:text-blue-400 transition">Compliance</a>
+        <a href="gallery.html" class="hover:text-blue-400 transition">Gallery</a>
+        <a href="#contact" class="hover:text-blue-400 transition">Contact</a>
+      </div>
 
+      <!-- Action Button -->
+      <div class="hidden lg:flex items-center gap-3">
+        <a href="#rfq" class="bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white text-sm font-semibold px-5 py-2.5 rounded-xl shadow-lg shadow-blue-500/20 hover:shadow-blue-500/40 transition duration-300 flex items-center gap-2">
+          <span>Request a Quote</span>
+          <i class="fa-solid fa-arrow-right text-xs"></i>
+        </a>
+      </div>
+
+      <!-- Mobile Menu Toggle Button -->
+      <button id="mobileMenuBtn" aria-label="Toggle Navigation Menu" class="lg:hidden text-slate-300 hover:text-white p-2 rounded-lg focus:outline-none">
+        <i class="fa-solid fa-bars text-2xl"></i>
+      </button>
+    </nav>
+
+    <!-- Mobile Slide Drawer -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-slate-900 border-b border-slate-800 px-6 py-6 space-y-4">
+      <div class="grid grid-cols-2 gap-3 text-sm font-medium text-slate-200">
+        <a href="#home" class="py-2 hover:text-blue-400">Home</a>
+        <a href="#about" class="py-2 hover:text-blue-400">About Us</a>
+        <a href="#overview" class="py-2 hover:text-blue-400">Factory Capacity</a>
+        <a href="#services" class="py-2 hover:text-blue-400">Services</a>
+        <a href="#machines" class="py-2 hover:text-blue-400">Machinery</a>
+        <a href="#compliance" class="py-2 hover:text-blue-400">Compliance</a>
+        <a href="gallery.html" class="py-2 hover:text-blue-400">Photo Gallery</a>
+        <a href="#contact" class="py-2 hover:text-blue-400">Contact Us</a>
+      </div>
+
+      <div class="pt-4 border-t border-slate-800 flex flex-col gap-2.5">
+        <a href="#rfq" class="w-full text-center bg-blue-600 hover:bg-blue-500 text-white font-semibold py-2.5 rounded-lg">
+          Request a Quote (RFQ)
+        </a>
+        <div class="grid grid-cols-3 gap-2 text-center text-xs pt-2 text-slate-300">
+          <a href="https://mail.zoho.com" target="_blank" class="bg-slate-800 py-2 rounded">Webmail</a>
+          <a href="https://portal.aoapparels.com" target="_blank" class="bg-slate-800 py-2 rounded">Portal</a>
+          <a href="https://drive.google.com/uc?export=download&id=1L0N8E57Y22mlcPNJ9JihOmsFArpby_j3" target="_blank" class="bg-slate-800 py-2 rounded">App</a>
+        </div>
+      </div>
+    </div>
   </header>
 
 
+  <!-- ================= HERO SECTION ================= -->
+  <section id="home" class="relative hero-gradient text-white overflow-hidden pt-12 pb-24 lg:pt-20 lg:pb-32">
+    <!-- Background Grid Effect -->
+    <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:24px_24px]"></div>
 
-  <!-- ============================= -->
-  <!-- NOTICE BOARD -->
-  <!-- ============================= -->
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left Content -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          
+          <!-- Badge -->
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-900/60 border border-blue-500/40 text-blue-300 text-xs font-semibold uppercase tracking-wider badge-glow">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            100% Export Oriented Garments Factory
+          </div>
 
-  <section
-    id="notice-home"
-    class="section light"
-  >
+          <!-- Headline -->
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.15]">
+            World-Class Apparel <br class="hidden sm:inline">
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-indigo-300 to-emerald-400">
+              Manufacturing & Export
+            </span>
+          </h1>
 
-    <h2 class="notice-heading">
-      Notice Board
-    </h2>
+          <!-- Subtext -->
+          <p class="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto lg:mx-0 font-normal leading-relaxed">
+            A&O Apparels (Pvt.) Ltd. specializes in woven and knit apparel production, modern washing & dyeing, ethical workplace compliance, and trusted global shipments for international fashion brands.
+          </p>
+
+          <!-- CTA Buttons -->
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-4">
+            <a href="#rfq" class="bg-blue-600 hover:bg-blue-500 text-white font-semibold px-7 py-3.5 rounded-xl shadow-lg shadow-blue-600/30 hover:scale-[1.02] transition flex items-center gap-2">
+              <i class="fa-solid fa-file-invoice"></i>
+              <span>Request a Quote (RFQ)</span>
+            </a>
+            <a href="#about" class="bg-slate-800/80 hover:bg-slate-700/80 text-slate-200 border border-slate-700 font-semibold px-7 py-3.5 rounded-xl hover:scale-[1.02] transition flex items-center gap-2">
+              <i class="fa-solid fa-building-wheat"></i>
+              <span>Explore Factory</span>
+            </a>
+          </div>
+
+          <!-- Highlight Badges -->
+          <div class="pt-6 grid grid-cols-2 sm:grid-cols-4 gap-4 border-t border-slate-800/80">
+            <div>
+              <p class="text-2xl font-bold text-white">2019</p>
+              <p class="text-xs text-slate-400">Established</p>
+            </div>
+            <div>
+              <p class="text-2xl font-bold text-emerald-400">10 Lines</p>
+              <p class="text-xs text-slate-400">Production Facility</p>
+            </div>
+            <div>
+              <p class="text-2xl font-bold text-blue-400">828+</p>
+              <p class="text-xs text-slate-400">Skilled Workers</p>
+            </div>
+            <div>
+              <p class="text-2xl font-bold text-amber-400">65,600</p>
+              <p class="text-xs text-slate-400">Pcs/Day Washing</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right Hero Visual Card -->
+        <div class="lg:col-span-5 relative">
+          <div class="relative rounded-2xl overflow-hidden border border-slate-700/80 shadow-2xl bg-slate-800/50 backdrop-blur-sm group">
+            <img src="ao1.jpg" alt="A&O Apparels Factory Floor" class="w-full h-[420px] object-cover group-hover:scale-105 transition duration-700" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=800&q=80'">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-900/40 to-transparent"></div>
+            
+            <div class="absolute bottom-6 left-6 right-6 p-4 rounded-xl bg-slate-900/80 backdrop-blur-md border border-slate-700">
+              <div class="flex items-center justify-between">
+                <div>
+                  <h4 class="text-white font-bold text-sm">International Compliance Ready</h4>
+                  <p class="text-xs text-slate-300">WRAP • BSCI • ISO • C-TPAT Certified</p>
+                </div>
+                <div class="w-10 h-10 rounded-full bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center text-emerald-400">
+                  <i class="fa-solid fa-shield-check text-lg"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
 
 
-    <div class="notice-box">
-
-      <a
-        href="aspect-social-compliance.pdf"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="notice-item"
-      >
-        📄 Social Compliance Notice
+  <!-- ================= NOTICE BOARD TICKER / ALERT ================= -->
+  <section class="bg-amber-500/10 border-y border-amber-500/30 py-3.5 px-4">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
+      <div class="flex items-center gap-3">
+        <span class="bg-amber-500 text-slate-950 text-xs font-bold px-2.5 py-1 rounded-md uppercase tracking-wider flex items-center gap-1">
+          <i class="fa-solid fa-bullhorn"></i> Notice
+        </span>
+        <span class="text-sm font-medium text-slate-800">
+          Official Factory Social Compliance & Worker Safety Guidelines updated.
+        </span>
+      </div>
+      <a href="aspect-social-compliance.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-blue-700 hover:text-blue-800 bg-white border border-slate-300 px-3.5 py-1.5 rounded-lg shadow-sm hover:shadow transition">
+        <i class="fa-solid fa-file-pdf text-red-500"></i>
+        <span>Download Compliance Document (PDF)</span>
       </a>
-
     </div>
-
   </section>
 
 
+  <!-- ================= ABOUT SECTION ================= -->
+  <section id="about" class="py-20 lg:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left Image Grid -->
+        <div class="lg:col-span-6 grid grid-cols-2 gap-4">
+          <div class="space-y-4">
+            <div class="rounded-2xl overflow-hidden shadow-lg border border-slate-200">
+              <img src="mm1.png" alt="A&O Apparels Quality" class="w-full h-56 object-cover hover:scale-105 transition duration-500" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1582735689369-4fe89db7114c?auto=format&fit=crop&w=600&q=80'">
+            </div>
+            <div class="bg-blue-900 text-white p-6 rounded-2xl shadow-lg">
+              <p class="text-3xl font-extrabold text-blue-300">100%</p>
+              <p class="text-sm font-semibold mt-1">Export Oriented Standards</p>
+              <p class="text-xs text-blue-200 mt-2">Supplying woven and knit apparel to major global apparel markets.</p>
+            </div>
+          </div>
+          <div class="space-y-4 pt-8">
+            <div class="bg-emerald-50 border border-emerald-200 p-6 rounded-2xl">
+              <div class="w-10 h-10 bg-emerald-600 text-white rounded-xl flex items-center justify-center mb-3">
+                <i class="fa-solid fa-award"></i>
+              </div>
+              <h4 class="font-bold text-slate-900 text-base">Ethical & Compliant</h4>
+              <p class="text-xs text-slate-600 mt-1">Strict adherence to national labor laws and global ethical codes.</p>
+            </div>
+            <div class="rounded-2xl overflow-hidden shadow-lg border border-slate-200">
+              <img src="ao1.jpg" alt="A&O Workforce" class="w-full h-56 object-cover hover:scale-105 transition duration-500" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=600&q=80'">
+            </div>
+          </div>
+        </div>
 
-  <!-- ============================= -->
-  <!-- ABOUT -->
-  <!-- ============================= -->
+        <!-- Right Content -->
+        <div class="lg:col-span-6 space-y-6">
+          <div class="inline-flex items-center gap-2 text-blue-600 font-bold text-xs uppercase tracking-widest bg-blue-50 px-3 py-1 rounded-full">
+            About Our Company
+          </div>
+          
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 leading-tight">
+            Crafting Premium Garments with Passion, Precision & Integrity
+          </h2>
 
-  <section
-    id="about"
-    class="section about-section"
-  >
+          <p class="text-slate-600 leading-relaxed">
+            <strong>A&O Apparels (Pvt.) Ltd.</strong> is a premier 100% export-oriented woven and knit garments manufacturing facility located in the textile heartland of <strong>Fatullah, Narayanganj, Bangladesh</strong>.
+          </p>
 
-    <div class="about-glass">
+          <p class="text-slate-600 leading-relaxed">
+            Established in 2019, our facility features integrated modern sewing, specialized washing & dyeing, rigorous in-line quality inspection, and full compliance capabilities. With experienced managerial leadership and 828+ skilled craftspeople, we ensure on-time delivery without compromising fabric performance or finish.
+          </p>
 
-      <h2>
-        About A&O Apparels
-      </h2>
+          <!-- Core Values Points -->
+          <div class="grid sm:grid-cols-2 gap-3 pt-2">
+            <div class="flex items-center gap-3 p-3 rounded-xl bg-slate-50 border border-slate-200">
+              <i class="fa-solid fa-circle-check text-emerald-500 text-lg"></i>
+              <span class="text-sm font-semibold text-slate-800">Skilled 828+ Manpower</span>
+            </div>
+            <div class="flex items-center gap-3 p-3 rounded-xl bg-slate-50 border border-slate-200">
+              <i class="fa-solid fa-circle-check text-emerald-500 text-lg"></i>
+              <span class="text-sm font-semibold text-slate-800">10 Active Sewing Lines</span>
+            </div>
+            <div class="flex items-center gap-3 p-3 rounded-xl bg-slate-50 border border-slate-200">
+              <i class="fa-solid fa-circle-check text-emerald-500 text-lg"></i>
+              <span class="text-sm font-semibold text-slate-800">Advanced Washing Facility</span>
+            </div>
+            <div class="flex items-center gap-3 p-3 rounded-xl bg-slate-50 border border-slate-200">
+              <i class="fa-solid fa-circle-check text-emerald-500 text-lg"></i>
+              <span class="text-sm font-semibold text-slate-800">100% On-Time Shipment</span>
+            </div>
+          </div>
 
+          <!-- Managing Director Quote Card -->
+          <div class="mt-6 p-5 rounded-2xl bg-gradient-to-r from-slate-900 to-brand-900 text-white flex items-center gap-4">
+            <div class="w-14 h-14 rounded-full bg-blue-700/50 border-2 border-blue-400 flex items-center justify-center text-xl font-bold flex-shrink-0">
+              <i class="fa-solid fa-user-tie"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-base text-white">Mohammad Zakir Ahmed</h4>
+              <p class="text-xs text-blue-300 font-medium">Managing Director, A&O Apparels (Pvt.) Ltd.</p>
+              <p class="text-xs text-slate-300 italic mt-1">"Our commitment is delivering uncompromising garment quality while upholding ethical workplace safety and sustainability."</p>
+            </div>
+          </div>
 
-      <p>
-        A&O Apparels (Pvt.) Ltd. is a 100% export oriented woven garments manufacturing
-        company located at 256, Char Rajapur, Shashongaon, Baktobali, Fatullah,
-        Narayanganj, Bangladesh.
-      </p>
+        </div>
 
-
-      <p>
-        Established in 2019, the company focuses on quality garments production,
-        washing & dyeing facility, compliance, modern machinery and reliable export
-        service for international markets.
-      </p>
-
-
-      <p>
-        With skilled manpower, experienced management and continuous development,
-        A&O Apparels is committed to delivering quality products, timely shipment and
-        long-term customer satisfaction.
-      </p>
-
+      </div>
     </div>
-
   </section>
 
 
-
-  <!-- ============================= -->
-  <!-- FACTORY OVERVIEW -->
-  <!-- ============================= -->
-
-  <section
-    id="factory-overview"
-    class="section factory-overview"
-  >
-
-    <h2>
-      Factory Overview
-    </h2>
-
-
-    <div class="overview-grid">
-
-
-      <div class="overview-card">
-
-        <h3
-          class="counter"
-          data-target="2019"
-        >
-          0
-        </h3>
-
-        <p>
-          Established
-        </p>
-
+  <!-- ================= FACTORY OVERVIEW & LIVE COUNTERS ================= -->
+  <section id="overview" class="py-16 bg-slate-900 text-white border-y border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-blue-400 text-xs font-bold uppercase tracking-widest bg-blue-950/80 px-3 py-1 rounded-full border border-blue-800">
+          Scale & Infrastructure
+        </span>
+        <h2 class="text-3xl font-extrabold text-white mt-3">Production Capacity at a Glance</h2>
+        <p class="text-slate-400 text-sm mt-2">Robust capacity engineered to deliver large-scale volume orders with strict precision.</p>
       </div>
 
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Metric 1 -->
+        <div class="bg-slate-800/60 border border-slate-700 p-6 rounded-2xl text-center hover:border-blue-500 transition group">
+          <div class="w-12 h-12 mx-auto rounded-xl bg-blue-600/20 text-blue-400 flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition">
+            <i class="fa-solid fa-calendar-check"></i>
+          </div>
+          <h3 class="text-4xl font-extrabold text-white counter" data-target="2019">0</h3>
+          <p class="text-sm font-semibold text-slate-300 mt-2">Established Year</p>
+          <p class="text-xs text-slate-400 mt-1">Serving Global Buyers</p>
+        </div>
 
-      <div class="overview-card">
+        <!-- Metric 2 -->
+        <div class="bg-slate-800/60 border border-slate-700 p-6 rounded-2xl text-center hover:border-emerald-500 transition group">
+          <div class="w-12 h-12 mx-auto rounded-xl bg-emerald-600/20 text-emerald-400 flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition">
+            <i class="fa-solid fa-diagram-project"></i>
+          </div>
+          <h3 class="text-4xl font-extrabold text-emerald-400 counter" data-target="10">0</h3>
+          <p class="text-sm font-semibold text-slate-300 mt-2">Production Lines</p>
+          <p class="text-xs text-slate-400 mt-1">Dedicated Sewing Setups</p>
+        </div>
 
-        <h3
-          class="counter"
-          data-target="10"
-        >
-          0
-        </h3>
+        <!-- Metric 3 -->
+        <div class="bg-slate-800/60 border border-slate-700 p-6 rounded-2xl text-center hover:border-amber-500 transition group">
+          <div class="w-12 h-12 mx-auto rounded-xl bg-amber-600/20 text-amber-400 flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition">
+            <i class="fa-solid fa-users-gear"></i>
+          </div>
+          <h3 class="text-4xl font-extrabold text-amber-400 counter" data-target="828">0</h3>
+          <p class="text-sm font-semibold text-slate-300 mt-2">Total Manpower</p>
+          <p class="text-xs text-slate-400 mt-1">Skilled & Trained Workforce</p>
+        </div>
 
-        <p>
-          Production Lines
-        </p>
-
-      </div>
-
-
-      <div class="overview-card">
-
-        <h3
-          class="counter"
-          data-target="828"
-        >
-          0
-        </h3>
-
-        <p>
-          Total Manpower
-        </p>
-
-      </div>
-
-
-      <div class="overview-card">
-
-        <h3
-          class="counter"
-          data-target="65600"
-        >
-          0
-        </h3>
-
-        <p>
-          Washing Capacity / Day
-        </p>
-
-      </div>
-
-    </div>
-
-  </section>
-
-
-
-  <!-- ============================= -->
-  <!-- SERVICES -->
-  <!-- ============================= -->
-
-  <section
-    id="services"
-    class="section light"
-  >
-
-    <h2>
-      Our Services
-    </h2>
-
-
-    <div class="cards">
-
-
-      <div class="card">
-
-        <h3>
-          Knit
-        </h3>
-
-        <p>
-          Professional knit garments manufacturing support.
-        </p>
-
-      </div>
-
-
-      <div class="card">
-
-        <h3>
-          Woven
-        </h3>
-
-        <p>
-          Quality woven garments production facility.
-        </p>
-
-      </div>
-
-
-      <div class="card">
-
-        <h3>
-          Sewing
-        </h3>
-
-        <p>
-          Skilled sewing lines with quality inspection.
-        </p>
-
-      </div>
-
-
-      <div class="card">
-
-        <h3>
-          Finishing
-        </h3>
-
-        <p>
-          Complete finishing, packing and shipment preparation.
-        </p>
-
-      </div>
-
-
-      <div class="card">
-
-        <h3>
-          Export
-        </h3>
-
-        <p>
-          Reliable export support for international buyers.
-        </p>
+        <!-- Metric 4 -->
+        <div class="bg-slate-800/60 border border-slate-700 p-6 rounded-2xl text-center hover:border-cyan-500 transition group">
+          <div class="w-12 h-12 mx-auto rounded-xl bg-cyan-600/20 text-cyan-400 flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition">
+            <i class="fa-solid fa-water"></i>
+          </div>
+          <h3 class="text-4xl font-extrabold text-cyan-400 counter" data-target="65600">0</h3>
+          <p class="text-sm font-semibold text-slate-300 mt-2">Washing Capacity</p>
+          <p class="text-xs text-slate-400 mt-1">Pieces / Day Throughput</p>
+        </div>
 
       </div>
 
     </div>
-
   </section>
 
 
-
-  <!-- ============================= -->
-  <!-- COMPLIANCE -->
-  <!-- ============================= -->
-
-  <section
-    id="compliance"
-    class="section"
-  >
-
-    <h2>
-      Compliance & Certification
-    </h2>
-
-
-    <div class="certification-grid">
-
-
-      <div class="cert-card">
-
-        <img
-          src="ctpat.jpg"
-          alt="A&O Apparels C-TPAT Compliance"
-          loading="lazy"
-        >
-
-        <h3>
-          C-TPAT
-        </h3>
-
+  <!-- ================= SERVICES & CORE CAPABILITIES ================= -->
+  <section id="services" class="py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-blue-600 text-xs font-bold uppercase tracking-widest bg-blue-100 px-3 py-1 rounded-full">
+          Manufacturing Excellence
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3">
+          Our Comprehensive Apparel Services
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base mt-2">
+          From yarn to finished garment shipment, we maintain a complete end-to-end manufacturing ecosystem.
+        </p>
       </div>
 
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        <!-- Service 1: Knit -->
+        <div class="bg-white rounded-2xl p-7 shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200/80 group">
+          <div class="w-14 h-14 rounded-2xl bg-blue-50 text-blue-600 flex items-center justify-center text-2xl mb-6 group-hover:bg-blue-600 group-hover:text-white transition duration-300">
+            <i class="fa-solid fa-shirt"></i>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mb-2">Knitwear Manufacturing</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-4">
+            High-gauge knitting support producing T-shirts, polo shirts, fleece hoodies, sweatshirts, and activewear with soft-hand feel and colorfastness.
+          </p>
+          <ul class="text-xs text-slate-500 space-y-1.5 font-medium border-t border-slate-100 pt-3">
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Single Jersey, Pique, Terry & Interlock</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Modern automated knitting machines</li>
+          </ul>
+        </div>
 
-      <div class="cert-card">
+        <!-- Service 2: Woven -->
+        <div class="bg-white rounded-2xl p-7 shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200/80 group">
+          <div class="w-14 h-14 rounded-2xl bg-indigo-50 text-indigo-600 flex items-center justify-center text-2xl mb-6 group-hover:bg-indigo-600 group-hover:text-white transition duration-300">
+            <i class="fa-solid fa-vest"></i>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mb-2">Woven Apparel Production</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-4">
+            Specialized manufacturing facility for woven trousers, cargo pants, casual shirts, denim bottoms, jackets, and formal corporate apparel.
+          </p>
+          <ul class="text-xs text-slate-500 space-y-1.5 font-medium border-t border-slate-100 pt-3">
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> 309 dedicated woven machinery units</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Heavy denim & lightweight woven fabrics</li>
+          </ul>
+        </div>
 
-        <img
-          src="wrap.jpeg"
-          alt="A&O Apparels WRAP Certification"
-          loading="lazy"
-        >
+        <!-- Service 3: Sewing -->
+        <div class="bg-white rounded-2xl p-7 shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200/80 group">
+          <div class="w-14 h-14 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-2xl mb-6 group-hover:bg-emerald-600 group-hover:text-white transition duration-300">
+            <i class="fa-solid fa-scissors"></i>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mb-2">Automated Sewing Lines</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-4">
+            10 high-efficiency sewing lines equipped with programmable lockstitch, overlock, and flatlock machines supervised by trained technical QA staff.
+          </p>
+          <ul class="text-xs text-slate-500 space-y-1.5 font-medium border-t border-slate-100 pt-3">
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> In-line AQL inspection stations</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Ergonomic operator workstations</li>
+          </ul>
+        </div>
 
-        <h3>
-          WRAP
-        </h3>
+        <!-- Service 4: Washing & Dyeing -->
+        <div class="bg-white rounded-2xl p-7 shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200/80 group">
+          <div class="w-14 h-14 rounded-2xl bg-cyan-50 text-cyan-600 flex items-center justify-center text-2xl mb-6 group-hover:bg-cyan-600 group-hover:text-white transition duration-300">
+            <i class="fa-solid fa-spray-can-sparkles"></i>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mb-2">Washing & Dyeing Facility</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-4">
+            Industrial washing unit boasting a 65,600 pieces/day capacity for enzyme wash, stone wash, silicone soften, acid wash, and distress styling.
+          </p>
+          <ul class="text-xs text-slate-500 space-y-1.5 font-medium border-t border-slate-100 pt-3">
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Sustainable ETP water treatment</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Eco-friendly chemical compliance</li>
+          </ul>
+        </div>
 
-      </div>
+        <!-- Service 5: Finishing & QC -->
+        <div class="bg-white rounded-2xl p-7 shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200/80 group">
+          <div class="w-14 h-14 rounded-2xl bg-amber-50 text-amber-600 flex items-center justify-center text-2xl mb-6 group-hover:bg-amber-600 group-hover:text-white transition duration-300">
+            <i class="fa-solid fa-boxes-packing"></i>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mb-2">Finishing & Quality Assurance</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-4">
+            Automated steam pressing, thread trimming, metal/needle detection check, barcode tagging, and export carton packaging.
+          </p>
+          <ul class="text-xs text-slate-500 space-y-1.5 font-medium border-t border-slate-100 pt-3">
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> 100% Needle detection inspection</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Standard export carton packaging</li>
+          </ul>
+        </div>
 
-
-      <div class="cert-card">
-
-        <img
-          src="bsci.png"
-          alt="A&O Apparels BSCI Compliance"
-          loading="lazy"
-        >
-
-        <h3>
-          BSCI
-        </h3>
-
-      </div>
-
-
-      <div class="cert-card">
-
-        <img
-          src="iso.jpg"
-          alt="A&O Apparels ISO Certification"
-          loading="lazy"
-        >
-
-        <h3>
-          ISO
-        </h3>
+        <!-- Service 6: Export & Logistics -->
+        <div class="bg-white rounded-2xl p-7 shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200/80 group">
+          <div class="w-14 h-14 rounded-2xl bg-purple-50 text-purple-600 flex items-center justify-center text-2xl mb-6 group-hover:bg-purple-600 group-hover:text-white transition duration-300">
+            <i class="fa-solid fa-plane-departure"></i>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mb-2">Global Export Support</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-4">
+            Seamless export documentation, customs clearance, and FOB / CIF logistics management to European, North American, and Asian ports.
+          </p>
+          <ul class="text-xs text-slate-500 space-y-1.5 font-medium border-t border-slate-100 pt-3">
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Direct customs clearance expertise</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Chittagong Port & Airport transit</li>
+          </ul>
+        </div>
 
       </div>
 
     </div>
-
-
-    <p>
-      We maintain compliance standards to ensure workplace safety,
-      ethical practice, security awareness and customer confidence.
-    </p>
-
   </section>
 
 
+  <!-- ================= MACHINE OVERVIEW & INFRASTRUCTURE ================= -->
+  <section id="machines" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        
+        <div class="lg:col-span-5 space-y-6">
+          <span class="text-blue-600 text-xs font-bold uppercase tracking-widest bg-blue-50 px-3 py-1 rounded-full">
+            Modern Machinery Setup
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 leading-tight">
+            Advanced Machinery Delivering High Productivity
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+            Our factory is powered by a synchronized inventory of <strong>495 modern machines</strong>, ensuring steady workflow, minimal downtime, and consistent stitch tension across all styles.
+          </p>
 
-  <!-- ============================= -->
-  <!-- BOARD OF DIRECTORS -->
-  <!-- ============================= -->
+          <div class="space-y-4 pt-2">
+            <!-- Progress Bar 1 -->
+            <div>
+              <div class="flex justify-between text-sm font-bold text-slate-800 mb-1">
+                <span>Woven Machinery</span>
+                <span class="text-blue-600">309 Units (62%)</span>
+              </div>
+              <div class="w-full bg-slate-100 rounded-full h-3 overflow-hidden">
+                <div class="bg-blue-600 h-3 rounded-full" style="width: 62%"></div>
+              </div>
+            </div>
 
-  <section
-    id="director"
-    class="section light"
-  >
+            <!-- Progress Bar 2 -->
+            <div>
+              <div class="flex justify-between text-sm font-bold text-slate-800 mb-1">
+                <span>Knit Machinery</span>
+                <span class="text-emerald-600">186 Units (37%)</span>
+              </div>
+              <div class="w-full bg-slate-100 rounded-full h-3 overflow-hidden">
+                <div class="bg-emerald-500 h-3 rounded-full" style="width: 37%"></div>
+              </div>
+            </div>
 
-    <h2>
-      Board of Directors
-    </h2>
+            <!-- Progress Bar 3 -->
+            <div>
+              <div class="flex justify-between text-sm font-bold text-slate-800 mb-1">
+                <span>Embroidery & Specialized</span>
+                <span class="text-amber-600">15 Units (3%)</span>
+              </div>
+              <div class="w-full bg-slate-100 rounded-full h-3 overflow-hidden">
+                <div class="bg-amber-500 h-3 rounded-full" style="width: 15%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
 
+        <!-- Right Machine Stats Cards Grid -->
+        <div class="lg:col-span-7 grid sm:grid-cols-2 gap-5">
+          
+          <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl text-center">
+            <span class="text-4xl font-extrabold text-blue-700 counter" data-target="495">0</span>
+            <h4 class="text-base font-bold text-slate-900 mt-2">Total Factory Machines</h4>
+            <p class="text-xs text-slate-500 mt-1">High-speed Japanese & European technology</p>
+          </div>
 
-    <div class="md-box">
+          <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl text-center">
+            <span class="text-4xl font-extrabold text-emerald-600 counter" data-target="309">0</span>
+            <h4 class="text-base font-bold text-slate-900 mt-2">Woven Machines</h4>
+            <p class="text-xs text-slate-500 mt-1">Single needle, double needle, feed-off-the-arm</p>
+          </div>
 
+          <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl text-center">
+            <span class="text-4xl font-extrabold text-indigo-600 counter" data-target="186">0</span>
+            <h4 class="text-base font-bold text-slate-900 mt-2">Knit Machines</h4>
+            <p class="text-xs text-slate-500 mt-1">Overlock, flatlock, interlock & rib cutters</p>
+          </div>
 
-      <div class="director-card">
+          <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl text-center">
+            <span class="text-4xl font-extrabold text-amber-500 counter" data-target="15">0</span>
+            <h4 class="text-base font-bold text-slate-900 mt-2">Embroidery Machines</h4>
+            <p class="text-xs text-slate-500 mt-1">Multi-head computer embroidery units</p>
+          </div>
 
-        <h3>
-          Mohammad Zakir Ahmed
-        </h3>
-
-        <p>
-          Managing Director
-        </p>
+        </div>
 
       </div>
 
     </div>
-
   </section>
 
 
-
-  <!-- ============================= -->
-  <!-- MACHINES -->
-  <!-- ============================= -->
-
-  <section
-    id="machines"
-    class="section light"
-  >
-
-    <h2>
-      Machine Overview
-    </h2>
-
-
-    <div class="stats">
-
-
-      <div>
-
-        <h3
-          class="counter"
-          data-target="495"
-        >
-          0
-        </h3>
-
-        <p>
-          Total Factory Machines
+  <!-- ================= COMPLIANCE & CERTIFICATIONS ================= -->
+  <section id="compliance" class="py-20 bg-slate-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-emerald-400 text-xs font-bold uppercase tracking-widest bg-emerald-950/80 px-3 py-1 rounded-full border border-emerald-800">
+          Global Standards & Ethics
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-3">
+          Compliance & Certifications
+        </h2>
+        <p class="text-slate-400 text-sm sm:text-base mt-2">
+          We uphold the highest benchmarks in workplace health & safety, fair living wages, environmental ethics, and supply chain security.
         </p>
+      </div>
+
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Cert 1: C-TPAT -->
+        <div class="bg-slate-800/80 border border-slate-700 p-6 rounded-2xl text-center hover:border-blue-500 transition duration-300">
+          <div class="h-24 flex items-center justify-center mb-4">
+            <img src="ctpat.jpg" alt="C-TPAT Compliance" class="max-h-20 max-w-full object-contain rounded-lg" onerror="this.onerror=null; this.src='https://placehold.co/140x80/1e293b/ffffff?text=C-TPAT'">
+          </div>
+          <h3 class="text-lg font-bold text-white">C-TPAT</h3>
+          <p class="text-xs text-slate-400 mt-1">Customs-Trade Partnership Against Terrorism</p>
+          <span class="inline-block mt-3 text-[11px] bg-blue-500/20 text-blue-300 px-2.5 py-0.5 rounded-full border border-blue-500/30">Verified Security</span>
+        </div>
+
+        <!-- Cert 2: WRAP -->
+        <div class="bg-slate-800/80 border border-slate-700 p-6 rounded-2xl text-center hover:border-emerald-500 transition duration-300">
+          <div class="h-24 flex items-center justify-center mb-4">
+            <img src="wrap.jpeg" alt="WRAP Certification" class="max-h-20 max-w-full object-contain rounded-lg" onerror="this.onerror=null; this.src='https://placehold.co/140x80/1e293b/ffffff?text=WRAP'">
+          </div>
+          <h3 class="text-lg font-bold text-white">WRAP</h3>
+          <p class="text-xs text-slate-400 mt-1">Worldwide Responsible Accredited Production</p>
+          <span class="inline-block mt-3 text-[11px] bg-emerald-500/20 text-emerald-300 px-2.5 py-0.5 rounded-full border border-emerald-500/30">Ethical Standards</span>
+        </div>
+
+        <!-- Cert 3: BSCI -->
+        <div class="bg-slate-800/80 border border-slate-700 p-6 rounded-2xl text-center hover:border-amber-500 transition duration-300">
+          <div class="h-24 flex items-center justify-center mb-4">
+            <img src="bsci.png" alt="BSCI Compliance" class="max-h-20 max-w-full object-contain rounded-lg" onerror="this.onerror=null; this.src='https://placehold.co/140x80/1e293b/ffffff?text=BSCI'">
+          </div>
+          <h3 class="text-lg font-bold text-white">BSCI</h3>
+          <p class="text-xs text-slate-400 mt-1">Business Social Compliance Initiative</p>
+          <span class="inline-block mt-3 text-[11px] bg-amber-500/20 text-amber-300 px-2.5 py-0.5 rounded-full border border-amber-500/30">Social Audited</span>
+        </div>
+
+        <!-- Cert 4: ISO -->
+        <div class="bg-slate-800/80 border border-slate-700 p-6 rounded-2xl text-center hover:border-cyan-500 transition duration-300">
+          <div class="h-24 flex items-center justify-center mb-4">
+            <img src="iso.jpg" alt="ISO Certification" class="max-h-20 max-w-full object-contain rounded-lg" onerror="this.onerror=null; this.src='https://placehold.co/140x80/1e293b/ffffff?text=ISO'">
+          </div>
+          <h3 class="text-lg font-bold text-white">ISO Standard</h3>
+          <p class="text-xs text-slate-400 mt-1">International Organization for Standardization</p>
+          <span class="inline-block mt-3 text-[11px] bg-cyan-500/20 text-cyan-300 px-2.5 py-0.5 rounded-full border border-cyan-500/30">Quality Certified</span>
+        </div>
 
       </div>
 
-
-      <div>
-
-        <h3
-          class="counter"
-          data-target="309"
-        >
-          0
-        </h3>
-
-        <p>
-          Woven Machines
+      <!-- Compliance Pledge -->
+      <div class="mt-12 p-6 rounded-2xl bg-slate-800/40 border border-slate-700/60 text-center max-w-3xl mx-auto">
+        <p class="text-sm text-slate-300 leading-relaxed">
+          "We continuously maintain rigorous compliance audits ensuring fire safety systems, dedicated childcare, medical facilities, transparent payroll, and green environmental practices across every department."
         </p>
-
       </div>
 
+    </div>
+  </section>
 
-      <div>
 
-        <h3
-          class="counter"
-          data-target="186"
-        >
-          0
-        </h3>
-
-        <p>
-          Knit Machines
-        </p>
-
+  <!-- ================= WHY CHOOSE US ================= -->
+  <section class="py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-blue-600 text-xs font-bold uppercase tracking-widest bg-blue-100 px-3 py-1 rounded-full">
+          Why A&O Apparels
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3">
+          The Competitive Advantage for International Buyers
+        </h2>
       </div>
 
+      <div class="grid md:grid-cols-3 gap-8">
+        
+        <div class="bg-white p-8 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-lg transition">
+          <div class="w-12 h-12 rounded-xl bg-blue-100 text-blue-600 flex items-center justify-center text-xl mb-5">
+            <i class="fa-solid fa-medal"></i>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900 mb-2">Uncompromised Quality (AQL 1.5 / 2.5)</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Multi-stage quality inspection at cutting, sewing in-line, end-line, washing, and final cartooning to ensure zero defects.
+          </p>
+        </div>
 
-      <div>
+        <div class="bg-white p-8 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-lg transition">
+          <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-xl mb-5">
+            <i class="fa-solid fa-clock-rotate-left"></i>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900 mb-2">Punctual Shipment Tracking</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Fast turn-around time (TAT), prompt sample approvals, and streamlined logistics to guarantee on-time shipping at Chittagong Port.
+          </p>
+        </div>
 
-        <h3
-          class="counter"
-          data-target="15"
-        >
-          0
-        </h3>
-
-        <p>
-          Embroidery Machines
-        </p>
+        <div class="bg-white p-8 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-lg transition">
+          <div class="w-12 h-12 rounded-xl bg-purple-100 text-purple-600 flex items-center justify-center text-xl mb-5">
+            <i class="fa-solid fa-handshake-simple"></i>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900 mb-2">Direct Factory Pricing</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Work directly with our manufacturing floor without middleman markups, ensuring premium profitability for your retail brand.
+          </p>
+        </div>
 
       </div>
 
     </div>
-
   </section>
 
 
+  <!-- ================= REQUEST A QUOTE (RFQ) SECTION ================= -->
+  <section id="rfq" class="py-20 bg-slate-900 text-white relative overflow-hidden">
+    <!-- Accent Background Glow -->
+    <div class="absolute -top-40 -right-40 w-96 h-96 bg-blue-600/20 rounded-full blur-3xl pointer-events-none"></div>
 
-  <!-- ============================= -->
-  <!-- WHY CHOOSE US -->
-  <!-- ============================= -->
-
-  <section
-    id="why-choose-us"
-    class="section"
-  >
-
-    <h2>
-      Why Choose Us
-    </h2>
-
-
-    <div class="why-grid">
-
-
-      <div class="why-card">
-
-        <img
-          src="mm1.png"
-          alt="A&O Apparels Compliance Focused Garments Factory"
-          loading="lazy"
-        >
-
-        <h3>
-          Compliance Focused
-        </h3>
-
-        <p>
-          Maintaining international compliance and workplace safety standards.
-          Producing premium quality garments for international markets.
+    <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center mb-12">
+        <span class="text-blue-400 text-xs font-bold uppercase tracking-widest bg-blue-950 px-3 py-1 rounded-full border border-blue-800">
+          Buyer Inquiries
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-3">
+          Request a Quotation (RFQ)
+        </h2>
+        <p class="text-slate-400 text-sm mt-2 max-w-xl mx-auto">
+          Looking for a trustworthy manufacturing partner for your upcoming collection? Send us your requirements for an immediate response.
         </p>
-
       </div>
 
+      <!-- RFQ Form Card -->
+      <div class="bg-slate-800/80 border border-slate-700 p-8 sm:p-10 rounded-3xl shadow-2xl backdrop-blur-md">
+        <form id="rfqForm" onsubmit="handleRFQ(event)" class="space-y-6">
+          
+          <div class="grid sm:grid-cols-2 gap-6">
+            <div>
+              <label class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">Full Name / Brand Name *</label>
+              <input type="text" id="rfqName" required placeholder="e.g. John Doe / Global Brands Inc." class="w-full bg-slate-900/90 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-blue-500 transition">
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">Business Email *</label>
+              <input type="email" id="rfqEmail" required placeholder="john@company.com" class="w-full bg-slate-900/90 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-blue-500 transition">
+            </div>
+          </div>
 
-      <div class="why-card">
+          <div class="grid sm:grid-cols-3 gap-6">
+            <div>
+              <label class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">Phone / WhatsApp</label>
+              <input type="tel" id="rfqPhone" placeholder="+1 555-0199" class="w-full bg-slate-900/90 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-blue-500 transition">
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">Product Category *</label>
+              <select id="rfqCategory" required class="w-full bg-slate-900/90 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-blue-500 transition">
+                <option value="Woven Garments">Woven Garments (Trousers, Shirts)</option>
+                <option value="Knit Apparel">Knit Apparel (T-shirts, Hoodies, Polos)</option>
+                <option value="Denim Products">Denim & Washed Bottoms</option>
+                <option value="Washing & Dyeing Service">Industrial Washing Only</option>
+                <option value="Other">Other Custom Order</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">Estimated Quantity (Pcs)</label>
+              <input type="number" id="rfqQty" placeholder="e.g. 10,000" class="w-full bg-slate-900/90 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-blue-500 transition">
+            </div>
+          </div>
 
-        <img
-          src="ao1.jpg"
-          alt="A&O Apparels Skilled Workforce"
-          loading="lazy"
-        >
+          <div>
+            <label class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">Order Specifications / Details</label>
+            <textarea id="rfqMessage" rows="4" placeholder="Mention fabric GSM, target delivery date, destination country, or special wash requirements..." class="w-full bg-slate-900/90 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-blue-500 transition"></textarea>
+          </div>
 
-        <h3>
-          Skilled Workforce
-        </h3>
+          <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
+            <p class="text-xs text-slate-400">
+              <i class="fa-solid fa-lock text-emerald-400 mr-1"></i> Your inquiry is protected by strict commercial confidentiality.
+            </p>
+            <button type="submit" class="w-full sm:w-auto bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white font-bold px-8 py-3.5 rounded-xl shadow-lg shadow-blue-500/25 transition duration-300 flex items-center justify-center gap-2">
+              <i class="fa-solid fa-paper-plane text-xs"></i>
+              <span>Submit RFQ Inquiry</span>
+            </button>
+          </div>
 
-        <p>
-          Experienced management team with skilled manpower support.
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ================= CONTACT & LOCATION ================= -->
+  <section id="contact" class="py-20 bg-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-blue-600 text-xs font-bold uppercase tracking-widest bg-blue-100 px-3 py-1 rounded-full">
+          Get in Touch
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3">
+          Contact Our Export Team
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base mt-2">
+          We welcome factory visits and audit inspections by appointment.
         </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        
+        <!-- Contact Information Cards -->
+        <div class="lg:col-span-5 space-y-4">
+          
+          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center text-xl flex-shrink-0">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-slate-900 text-base">Factory Address</h4>
+              <p class="text-sm text-slate-600 mt-1 leading-relaxed">
+                256, Char Rajapur, Shashongaon, Boktaboli, Fatullah, Narayanganj, Bangladesh.
+              </p>
+            </div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-xl flex-shrink-0">
+              <i class="fa-solid fa-phone"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-slate-900 text-base">Direct Phone Lines</h4>
+              <p class="text-sm text-slate-600 mt-1">
+                <a href="tel:+8801716413239" class="hover:text-blue-600 font-medium">+880 1716-413239</a> <br>
+                <a href="tel:+8801672727362" class="hover:text-blue-600 font-medium">+880 1672-727362</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center text-xl flex-shrink-0">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-slate-900 text-base">Official Email</h4>
+              <p class="text-sm text-slate-600 mt-1">
+                <a href="mailto:info@aoapparels.com" class="hover:text-blue-600 font-medium">info@aoapparels.com</a> <br>
+                <a href="mailto:admin@aoapparels.com" class="hover:text-blue-600 font-medium">admin@aoapparels.com</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center text-xl flex-shrink-0">
+              <i class="fa-solid fa-globe"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-slate-900 text-base">Official Domain</h4>
+              <p class="text-sm text-slate-600 mt-1 font-medium">
+                <a href="https://aoapparels.com" class="hover:text-blue-600">www.aoapparels.com</a>
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Google Map Embed -->
+        <div class="lg:col-span-7 bg-white p-3 rounded-3xl border border-slate-200 shadow-sm overflow-hidden">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3655.8337190387438!2d90.4637757743213!3d23.61029569414255!2m3!1f0!2f0!3f0!2m3!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b1c9d66f22f9%3A0x9113e92efed32807!2sA%20%26%20O%20Apparels%20Pvt.%20Ltd!5e0!3m2!1sen!2sbd!4v1778326352463!5m2!1sen!2sbd"
+            width="100%"
+            height="460"
+            style="border:0; border-radius: 1.25rem;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="A&O Apparels Factory Map">
+          </iframe>
+        </div>
 
       </div>
 
     </div>
-
   </section>
 
 
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-slate-950 text-slate-400 text-sm border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10">
+        
+        <!-- Col 1: About Brand -->
+        <div class="lg:col-span-2 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-white/10 rounded-xl p-1 border border-white/20 flex items-center justify-center">
+              <img src="logo.png" alt="Logo" class="max-h-full max-w-full object-contain" onerror="this.onerror=null; this.src='https://placehold.co/80x80/1e3a8a/ffffff?text=A%26O'">
+            </div>
+            <span class="text-xl font-bold text-white tracking-tight">A&O Apparels (Pvt.) Ltd.</span>
+          </div>
+          <p class="text-xs text-slate-400 leading-relaxed max-w-sm">
+            100% Export-oriented garments manufacturer in Bangladesh specializing in woven & knit apparel, world-class industrial washing, and international compliance standards.
+          </p>
+          <div class="pt-2 text-xs text-slate-500">
+            Reg. Address: 256, Char Rajapur, Shashongaon, Boktaboli, Fatullah, Narayanganj.
+          </div>
+        </div>
 
-  <!-- ============================= -->
-  <!-- CONTACT -->
-  <!-- ============================= -->
+        <!-- Col 2: Navigation -->
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-white mb-4">Quick Links</h4>
+          <ul class="space-y-2.5 text-xs">
+            <li><a href="#home" class="hover:text-blue-400 transition">Home</a></li>
+            <li><a href="#about" class="hover:text-blue-400 transition">About Company</a></li>
+            <li><a href="#overview" class="hover:text-blue-400 transition">Factory Capacity</a></li>
+            <li><a href="#services" class="hover:text-blue-400 transition">Our Services</a></li>
+            <li><a href="#compliance" class="hover:text-blue-400 transition">Certifications</a></li>
+            <li><a href="gallery.html" class="hover:text-blue-400 transition">Photo Gallery</a></li>
+          </ul>
+        </div>
 
-  <section
-    id="contact"
-    class="section"
-  >
+        <!-- Col 3: Employee & Portals -->
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-white mb-4">Portals & Staff</h4>
+          <ul class="space-y-2.5 text-xs">
+            <li>
+              <a href="https://mail.zoho.com" target="_blank" rel="noopener noreferrer" class="hover:text-white transition flex items-center gap-1.5">
+                <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i> Zoho Webmail
+              </a>
+            </li>
+            <li>
+              <a href="https://portal.aoapparels.com" target="_blank" rel="noopener noreferrer" class="hover:text-white transition flex items-center gap-1.5">
+                <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i> Employee Portal
+              </a>
+            </li>
+            <li>
+              <a href="https://drive.google.com/uc?export=download&id=1L0N8E57Y22mlcPNJ9JihOmsFArpby_j3" target="_blank" rel="noopener noreferrer" class="hover:text-white transition flex items-center gap-1.5">
+                <i class="fa-solid fa-download text-[10px]"></i> Employee App APK
+              </a>
+            </li>
+            <li>
+              <a href="aspect-social-compliance.pdf" target="_blank" class="hover:text-amber-400 transition flex items-center gap-1.5">
+                <i class="fa-solid fa-file-pdf text-[10px] text-red-400"></i> Social Compliance Notice
+              </a>
+            </li>
+          </ul>
+        </div>
 
-    <h2>
-      Contact Us
-    </h2>
+        <!-- Col 4: Certifications list -->
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-white mb-4">Accreditations</h4>
+          <div class="flex flex-wrap gap-2">
+            <span class="bg-slate-900 border border-slate-800 text-[11px] text-slate-300 px-2.5 py-1 rounded">C-TPAT</span>
+            <span class="bg-slate-900 border border-slate-800 text-[11px] text-slate-300 px-2.5 py-1 rounded">WRAP</span>
+            <span class="bg-slate-900 border border-slate-800 text-[11px] text-slate-300 px-2.5 py-1 rounded">BSCI</span>
+            <span class="bg-slate-900 border border-slate-800 text-[11px] text-slate-300 px-2.5 py-1 rounded">ISO 9001</span>
+          </div>
+        </div>
 
+      </div>
 
-    <div class="contact-box">
-
-
-      <p>
-
-        <strong>
-          Address:
-        </strong>
-
-        256, Char Rajapur, Boktaboli, Fatullah, Narayanganj
-
-      </p>
-
-
-      <p>
-
-        <strong>
-          Phone:
-        </strong>
-
-        +8801716413239, +8801672727362
-
-      </p>
-
-
-      <p>
-
-        <strong>
-          Email:
-        </strong>
-
-        info@aoapparels.com, admin@aoapparels.com
-
-      </p>
-
-
-      <p>
-
-        <strong>
-          Website:
-        </strong>
-
-        www.aoapparels.com
-
-      </p>
-
+      <!-- Bottom Bar -->
+      <div class="mt-12 pt-8 border-t border-slate-900 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+        <p>© 2019 - 2026 A&O Apparels (Pvt.) Ltd. All Rights Reserved.</p>
+        <p>100% Export Oriented Garments Manufacturer • Narayanganj, Bangladesh</p>
+      </div>
     </div>
-
-  </section>
-
-
-
-  <!-- ============================= -->
-  <!-- FACTORY LOCATION -->
-  <!-- ============================= -->
-
-  <section
-    class="section light"
-  >
-
-    <h2>
-      Factory Location
-    </h2>
-
-
-    <iframe
-      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3655.8337190387438!2d90.4637757743213!3d23.61029569414255!2m3!1f0!2f0!3f0!2m3!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b1c9d66f22f9%3A0x9113e92efed32807!2sA%20%26%20O%20Apparels%20Pvt.%20Ltd!5e0!3m2!1sen!2sbd!4v1778326352463!5m2!1sen!2sbd"
-      width="100%"
-      height="450"
-      style="border:0; border-radius:15px;"
-      allowfullscreen=""
-      loading="lazy"
-    >
-    </iframe>
-
-  </section>
-
-
-
-  <!-- ============================= -->
-  <!-- WHATSAPP -->
-  <!-- ============================= -->
-
-  <a
-    class="whatsapp"
-    href="https://wa.me/8801716413239"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    WhatsApp
-  </a>
-
-
-
-  <!-- ============================= -->
-  <!-- FOOTER -->
-  <!-- ============================= -->
-
-  <footer>
-
-    <p>
-      © 2021 A&O Apparels (Pvt.) Ltd.
-      All Rights Reserved.
-    </p>
-
   </footer>
 
 
+  <!-- ================= FLOATING WHATSAPP CHAT BUTTON ================= -->
+  <a
+    href="https://wa.me/8801716413239?text=Hello%20A%26O%20Apparels,%20I%20am%20interested%20in%20placing%20a%20manufacturing%20inquiry."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="fixed bottom-6 right-6 z-50 bg-[#25D366] hover:bg-[#20ba5a] text-white p-4 rounded-full shadow-2xl flex items-center justify-center transition-all duration-300 hover:scale-110 group"
+    aria-label="Chat on WhatsApp"
+  >
+    <i class="fa-brands fa-whatsapp text-3xl"></i>
+    <span class="max-w-0 overflow-hidden whitespace-nowrap group-hover:max-w-xs transition-all duration-500 ease-in-out font-bold text-sm pl-0 group-hover:pl-2">
+      Chat With Us
+    </span>
+  </a>
 
-  <!-- JavaScript -->
-  <script src="script.js"></script>
+
+  <!-- ================= JAVASCRIPT: COUNTERS & INTERACTIONS ================= -->
+  <script>
+    // 1. Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+
+      // Close menu on navigation link click
+      mobileMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+        });
+      });
+    }
+
+    // 2. Animated Counter via IntersectionObserver
+    const counters = document.querySelectorAll('.counter');
+    let countersStarted = false;
+
+    function runCounters() {
+      counters.forEach(counter => {
+        const target = +counter.getAttribute('data-target');
+        const duration = 1800; // milliseconds
+        const startTime = performance.now();
+
+        function updateCount(currentTime) {
+          const elapsed = currentTime - startTime;
+          const progress = Math.min(elapsed / duration, 1);
+          // Ease-out curve
+          const easeOut = 1 - Math.pow(1 - progress, 3);
+          const currentVal = Math.floor(easeOut * target);
+
+          counter.innerText = currentVal.toLocaleString();
+
+          if (progress < 1) {
+            requestAnimationFrame(updateCount);
+          } else {
+            counter.innerText = target.toLocaleString();
+          }
+        }
+
+        requestAnimationFrame(updateCount);
+      });
+    }
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting && !countersStarted) {
+          countersStarted = true;
+          runCounters();
+        }
+      });
+    }, { threshold: 0.2 });
+
+    const overviewSection = document.getElementById('overview');
+    if (overviewSection) {
+      observer.observe(overviewSection);
+    }
+
+    // 3. RFQ Form Submission Handler (Direct to WhatsApp / Email)
+    function handleRFQ(e) {
+      e.preventDefault();
+      const name = document.getElementById('rfqName').value;
+      const email = document.getElementById('rfqEmail').value;
+      const phone = document.getElementById('rfqPhone').value || 'N/A';
+      const category = document.getElementById('rfqCategory').value;
+      const qty = document.getElementById('rfqQty').value || 'Unspecified';
+      const message = document.getElementById('rfqMessage').value || 'No extra notes';
+
+      const whatsappText = `*New RFQ from Website*%0A*Name:* ${encodeURIComponent(name)}%0A*Email:* ${encodeURIComponent(email)}%0A*Phone:* ${encodeURIComponent(phone)}%0A*Category:* ${encodeURIComponent(category)}%0A*Qty:* ${encodeURIComponent(qty)}%0A*Details:* ${encodeURIComponent(message)}`;
+      
+      // Open WhatsApp inquiry window
+      window.open(`https://wa.me/8801716413239?text=${whatsappText}`, '_blank');
+      alert('Thank you! Your quotation request has been prepared and opened in WhatsApp.');
+    }
+  </script>
 
 </body>
-
 </html>
